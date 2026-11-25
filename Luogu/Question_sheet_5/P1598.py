@@ -9,5 +9,13 @@ for _ in range(4):
         if char in words:
             words[char] += 1
 
-for key in sorted(words.keys()):
-    print(f"{key} : {words[key]}")
+def bar_chart_display():
+    top = max(words.values())
+    for h in range(top, 0, -1):
+        row = []
+        for key in sorted(words):
+            row.append('*' if words[key] >= h else ' ')
+        print(' '.join(row).rstrip())
+    print(' '.join(sorted(words)))
+
+bar_chart_display()
