@@ -2,6 +2,10 @@
 *.exe
 *.dll
 .DS_Store
-*.log
+
 *.out
+*.bin
 *.dSYM/
+a.out
+
+.cph/

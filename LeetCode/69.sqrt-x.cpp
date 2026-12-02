@@ -8,11 +8,13 @@
 class Solution {
   public:
     int mySqrt(int x) {
-        for (int i = 1; i < x / 2 + 1; i++) {
+        if (x < 2) return x;
+        long long i = 1;
+        for (; i < x / 2 + 1; i++) {
             if (i * i == x) {
-                return i;
+                return (int)i;
             } else if (i * i > x) {
-                return i - 1;
+                return (int)(i - 1);
             }
         }
         return x / 2;
